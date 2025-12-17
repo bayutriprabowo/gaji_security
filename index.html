@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gaji Security</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body class="bg-light">
+    <div class="container mt-4 ml-1 mr-1">
+      <h1>Masukkan data-datanya</h1>
+      <div class="mb-3">
+        <button id="hitungTotalGaji" class="btn btn-success">Hitung Total Gaji</button>
+        <label for="total_gaji_keseluruhan" class="form-label">Total Gaji Keseluruhan</label>
+        <input id="total_gaji_keseluruhan" type="text" name="total_gaji_keseluruhan" class="form-control total_gaji_keseluruhan"  placeholder="total gaji yang akan keluar">
+      </div>
+      <button id="hitung" class="btn btn-success">Hitung</button>
+      <button id="addRow" class="btn btn-primary">Tambah Tabel</button>
+      
+      
+    <table id="tableLengkap" class="table table-bordered">
+        <thead>
+            <tr>
+                <th class="col-4">ID Pekerja</th>
+                <th class="col-4">Nama</th>
+                <th class="col-4">Lama Bekerja</th>
+                <th class="col-4">Gaji Pokok</th>
+                <th class="col-4">Tunjangan Uang Makan</th>
+                <th class="col-4">Jumlah Hari Lembur</th>
+                <th class="col-4">Uang Lembur</th>
+                <th class="col-4">Uang Lembur Normatif</th>
+                <th class="col-4">Potongan BPJS TK</th>
+                <th class="col-4">Potongan BPJS Kesehatan</th>
+                <th class="col-4">Potongan Seragam (perbulan)</th>
+                <th class="col-4">Subtotal</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Rows will be added here -->
+        </tbody>
+    </table>
+
+    <button id="hitungNormatif" class="btn btn-success">Hitung Normatif</button>
+    <button id="hitungTotalNormatif" class="btn btn-success">Hitung Total Normatif</button>
+    <button id="addRowNormatif" class="btn btn-primary">Tambah Tabel Normatif</button>
+    <table id="tableNormatif" class="table display">
+        <thead>
+            <tr>
+                <th>ID Pekerja</th>
+                <th>Nama</th>
+                <th>Hari ke</th>
+                <th>Jumlah Jam</th>
+                <th>Uang Lembur Normatif Perhari</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Rows will be added here -->
+        </tbody>
+    </table>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <!-- <script src="https://cdn.datatables.net/2.3.5/js/dataTables.js"></script> -->
+    <script src="script.js"></script>
+  </body>
+</html>
